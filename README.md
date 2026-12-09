@@ -9,8 +9,6 @@ A relational database for a used car dealership, designed from an IDEF0 model of
 
 ## Process model
 
-![Context diagram](idef0/00_context.png)
-
 The business is split into four main processes:
 
 - **A1 Acquisition**: inspection, valuation and negotiation with the seller
@@ -18,11 +16,9 @@ The business is split into four main processes:
 - **A3 Marketing**: photos, listings and handling customer inquiries
 - **A4 Sales**: test drive, negotiation, contract and payment
 
-All diagrams are in the [`idef0`](idef0/) folder. Labels are in Serbian.
+The diagrams are in [`idef0/IDEF0_used_car_dealership.drawio`](idef0/IDEF0_used_car_dealership.drawio) and open in [draw.io](https://app.diagrams.net). Labels are in Serbian.
 
 ## Database
-
-![EER diagram](er-diagram.png)
 
 Each process stores its data in its own table:
 
